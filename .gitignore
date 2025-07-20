@@ -1,0 +1,28 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+api/Getaround_Pricing/.gitattributes
+api/Getaround_Pricing/README.md
+api/.dockerignore
+api/.env
+api/.gitignore
+
+Delay/Getaround_Delay/.venv/
+Delay/Getaround_Delay/.dockerignore
+Delay/Getaround_Delay/.gitattributes
+Delay/Getaround_Delay/.gitignore
+Delay/Getaround_Delay/.README.md
+
+Pricing/mlflow/.gitattributes
+Pricing/mlflow/README.md
+
